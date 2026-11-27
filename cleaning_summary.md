@@ -1,4 +1,4 @@
-# Data Cleaning Summary - Mall Customers Dataset
+# Data Cleaning Summary - Mall Customers Datasets
 
 ## Changes Performed:
 1. **Column Normalization:** Converted all column headers to lowercase and replaced spaces with underscores (e.g., `Annual Income (k$)` $\rightarrow$ `annual_income_k$`) for easier querying.
